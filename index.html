@@ -1,73 +1,101 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="Description" content="Boilerplate for polaris chip">
   <base href="/">
+  <title>polaris-chip / my-card</title>
 
   <style>
-    :root,
-    html,
-    body {
+    :root, html, body {
       margin: 0;
       padding: 0;
       font-family: sans-serif;
       background-color: #ededed;
     }
-    polaris-chip {
+
+    h1 {
+      text-align: center;
+    }
+
+    polaris-chip,
+    my-card {
       margin: 16px;
     }
+
+    /* Example of overriding fancy styling externally */
+    my-card[fancy] {
+      --my-card-bg: #ffb347;
+      --my-card-border: #ff3d00;
+    }
   </style>
-  <title>polaris-chip / my-card</title>
 </head>
 
 <body>
-  <h1>polaris-chip</h1>
-  <!-- this is going to do whatever the tag's defaults are -->
+  <h1>Polaris Chip</h1>
+
+  <!-- Polaris Chip elements stay exactly as before -->
   <polaris-chip title="News of Record" link="https://psu.edu/"></polaris-chip>
   <polaris-chip title="Faculty and Staff"></polaris-chip>
   <polaris-chip title="Sports are the only thing that matter"></polaris-chip>
   <polaris-chip title="Grants and donations"></polaris-chip>
 
-  <h1>my-card</h1>
-    <my-card
+  <h1>My Cards</h1>
+
+  <!-- Fully upgraded my-card elements -->
+  <my-card
     title="HAX Program"
     img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-c2FEn_C2WMXR5MxNI-suC_pvZtWogwtB4Q&s"
-    bg="grey"
-    border="white"
-  ></my-card>
+  >
+    <p>
+      The HackPSU Learning Lab provides hands-on experiences for students
+      of all backgrounds. <strong>Bold text works!</strong>
+    </p>
+  </my-card>
 
   <my-card
     title="HackPSU"
     img="https://github.com/elmsln.png"
-    bg="purple"
-    border="gold"
-  ></my-card>
+    fancy
+  >
+    <p>
+      HackPSU is the premier hackathon at Penn State. You can <em>learn</em>
+      and <strong>create</strong> amazing projects.
+    </p>
+  </my-card>
 
-  <my-card
-    title="Cyber Club"
-    bg="black"
-    border="red"
-  ></my-card>
+  <my-card title="Cyber Club">
+    <p>
+      Cyber Club is all about cybersecurity competitions, learning, and
+      fun. <strong>Real HTML works!</strong>
+    </p>
+  </my-card>
 
   <my-card
     title="Lit Components"
-    bg="navy"
     img="https://i0.wp.com/cdn.onwardstate.com/uploads/2014/02/NittanyLionLogo.jpg?fit=775%2C491&ssl=1"
-    border="cyan"
-  ></my-card>
+    fancy
+  >
+    <p>
+      Lit Components make building web components simple and
+      reactive.
+    </p>
+  </my-card>
 
   <my-card
     title="Web Components Go Hard"
     bg="darkgreen"
-    border="lime"
-  ></my-card>
+    fancy
+  >
+    <p>
+      This card is
+      <strong>awesome</strong>!
+    </p>
+  </my-card>
 
-  <!-- this is what is bringing in the definition for this tag -->
+  <!-- Scripts -->
   <script type="module" src="./src/polaris-chip.js"></script>
   <script type="module" src="./src/my-card.js"></script>
 </body>
-
 </html>
