@@ -23,19 +23,12 @@
     my-card {
       margin: 16px;
     }
-
-    /* Example of overriding fancy styling externally */
-    my-card[fancy] {
-      --my-card-bg: #ffb347;
-      --my-card-border: #ff3d00;
-    }
   </style>
 </head>
 
 <body>
   <h1>Polaris Chip</h1>
 
-  <!-- Polaris Chip elements stay exactly as before -->
   <polaris-chip title="News of Record" link="https://psu.edu/"></polaris-chip>
   <polaris-chip title="Faculty and Staff"></polaris-chip>
   <polaris-chip title="Sports are the only thing that matter"></polaris-chip>
@@ -43,58 +36,98 @@
 
   <h1>My Cards</h1>
 
-  <!-- Fully upgraded my-card elements -->
   <my-card
-    title="HAX Program"
-    img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-c2FEn_C2WMXR5MxNI-suC_pvZtWogwtB4Q&s"
+    title="Jonathan Taylor"
+    bg="red"
+    img="https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4242335.png&w=350&h=254"
   >
     <p>
-      The HackPSU Learning Lab provides hands-on experiences for students
-      of all backgrounds. <strong>Bold text works!</strong>
+      <strong>Jonathan Taylor</strong> is a powerful and explosive running back
+      known for his <em>elite vision</em>, balance, and breakaway speed.
+      He was a dominant force at <strong>Wisconsin</strong>.
     </p>
-  </my-card>
-
-  <my-card
-    title="HackPSU"
-    img="https://github.com/elmsln.png"
-    fancy
-  >
     <p>
-      HackPSU is the premier hackathon at Penn State. You can <em>learn</em>
-      and <strong>create</strong> amazing projects.
+      He consistently ranks among league leaders in
+      <em>rushing yards</em> and touchdowns.
     </p>
-  </my-card>
-
-  <my-card title="Cyber Club">
-    <p>
-      Cyber Club is all about cybersecurity competitions, learning, and
-      fun. <strong>Real HTML works!</strong>
-    </p>
+    <a href="https://www.espn.com/nfl/player/_/id/4241478/jonathan-taylor" target="_blank">
+      View on ESPN
+    </a>
   </my-card>
 
   <my-card
-    title="Lit Components"
-    img="https://i0.wp.com/cdn.onwardstate.com/uploads/2014/02/NittanyLionLogo.jpg?fit=775%2C491&ssl=1"
-    fancy
+    title="Kenneth Walker III"
+    bg="blue"
+    img="https://www.playerprofiler.com/wp-content/uploads/2018/01/Kenneth-Walker.png"
   >
     <p>
-      Lit Components make building web components simple and
-      reactive.
+      <strong>Kenneth Walker III</strong> is known for his
+      <em>elite acceleration</em> and ability to make defenders miss.
+      He broke out at <strong>Michigan State</strong>.
     </p>
+    <p>
+      Walker thrives on outside runs, showing
+      <em>excellent patience</em> before exploding through gaps.
+    </p>
+    <a href="https://www.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii" target="_blank">
+      View on ESPN
+    </a>
   </my-card>
 
   <my-card
-    title="Web Components Go Hard"
-    bg="darkgreen"
-    fancy
+    title="Devon Achane"
+    bg="yellow"
+    img="https://a.espncdn.com/i/headshots/nfl/players/full/4429160.png"
   >
     <p>
-      This card is
-      <strong>awesome</strong>!
+      <strong>Devon Achane</strong> brings <em>track-level speed</em> to the NFL,
+      making him a threat from <strong>anywhere on the field</strong>.
     </p>
+    <p>
+      Despite a smaller frame, Achane shows
+      <em>toughness between the tackles</em>.
+    </p>
+    <a href="https://www.espn.com/nfl/player/_/id/4685748/devon-achane" target="_blank">
+      View on ESPN
+    </a>
   </my-card>
 
-  <!-- Scripts -->
+  <my-card
+    title="Christian McCaffrey"
+    bg="green"
+    img="https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/3117251.png"
+  >
+    <p>
+      <strong>Christian McCaffrey</strong> is one of the most
+      <em>versatile offensive players</em> in the NFL.
+    </p>
+    <p>
+      His <em>vision</em>, agility, and football IQ allow him to thrive in
+      <strong>any offensive system</strong>.
+    </p>
+    <a href="https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey" target="_blank">
+      View on ESPN
+    </a>
+  </my-card>
+
+  <my-card
+    title="Derrick Henry"
+    bg="orange"
+    img="https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/3043078.png&w=350&h=254"
+  >
+    <p>
+      <strong>Derrick Henry</strong> is known for his
+      <em>rare combination of size and speed</em>.
+    </p>
+    <p>
+      He becomes more dangerous as defenses
+      <strong>wear down late in games</strong>.
+    </p>
+    <a href="https://www.espn.com/nfl/player/_/id/3043078/derrick-henry" target="_blank">
+      View on ESPN
+    </a>
+  </my-card>
+
   <script type="module" src="./src/polaris-chip.js"></script>
   <script type="module" src="./src/my-card.js"></script>
 </body>
